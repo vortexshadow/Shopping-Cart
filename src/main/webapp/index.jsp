@@ -8,7 +8,8 @@
 <title>Insert title here</title>
 </head>
 <body>
-Hello World!
- <button><a href="<c:url value="/hello" />" >Click Here</a></button> 
+ <%@ include file="WEB-INF/page/navbar.jsp"%> 
+ <%@ include file="WEB-INF/page/slider.jsp"%> 
+ <%@ include file="WEB-INF/page/footer.jsp"%> 
 </body>
 </html>
