@@ -19,7 +19,7 @@
 	href="<c:url value="/resource/css/productList.css"/>">
 </head>
 <body>
-	<div class="container" id="productTable" style="width:1000px">
+	<div class="container" id="productTable" style="width:1145px">
 		<h2>User Management</h2>
 		<p>The List of Users in our Database</p>
 		<table class="table table-hover" id="productList">
@@ -54,7 +54,7 @@
 						<td>${user.roleType}</td>
 						
 						<td>
-						    <a href="admin/delete/${user.userId}"> <span
+						    <a href="user/delete/${user.userId}"> <span
 								class="glyphicon glyphicon-trash"></span></a></td>  
 					</tr>
 				</c:forEach>
